@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+     <div class="navbar">
+  <nav>
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo.png" alt="Company Logo">
+      </a>
+    </div>
+
+    <div class="toggle-btn" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul>
+      <li><a href="index.html"><img src="images/home.png" alt="Home"><h3>Home</h3></a></li>
+      <li><a href="menu.html"><img src="images/menu.png" alt="Menu"><h3>Menu</h3></a></li>
+      <li><a href="reserve.html"><img src="images/res.png" alt="Reservation"><h3>Reservation</h3></a></li>
+      <li><a href="index.html#contact"><img src="images/contact.png" alt="Contact"><h3>Contact</h3></a></li>
+      <li>
+        <img src="images/search.png" alt="Search">
+        <input type="text" placeholder="Search...">
+      </li>
+    </ul>
+  </nav>
+</div>
+
+    <!-- ===== MENU SECTION ===== -->
+  <section class="menu-section" id="menu">
+    <div class="menu-container">
+      <div class="menu-text">
+        <h1 id="dish-title">Margherita Pizza</h1>
+        <p id="dish-desc">Classic Italian pizza with mozzarella and basil.</p>
+        <button class="order-btn">Pick Me, Im Yummy!</button>
+      </div>
+      <div class="menu-image">
+        <!-- 18 images -->
+        <img src="images/panneer.jpg" class="active" data-title="Paneer Tikka" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+        <img src="images/corn.jpg" data-title="Spicy Mexican Corn" data-desc="Rating: ⭐⭐⭐⭐⭐ (5/5)">
+        <img src="images/fruits.jpg" data-title="Berry Bliss Salad" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+        <img src="images/salisberrysteak.jpg" data-title="SalisberrySteak" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+        <img src="images/ST.png" data-title="BBQ Glazed Flank Steak" data-desc="⭐⭐⭐⭐⭐ (5/5)">
+        <img src="images/roll.jpg" data-title="Spicy Steak Wraps" data-desc="⭐⭐⭐⭐⭐ (5/5)">
+        <img src="images/veg.jpg" data-title="Classic Caesar Salad (Veg)" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+        <img src="images/vegsalad.jpg" data-title="Classic Spinach Salad" data-desc="Rating: ⭐⭐⭐⭐⭐ (5/5)">
+        <img src="images/panneer.jpg" data-title="Paneer Tikka" data-desc="Rating: ⭐⭐⭐⭐⭐ (5/5)">
+        <img src="images/pasta.jpg" data-title="Steak" data-desc="Juicy grilled steak cooked to perfection.">
+        <img src="images/noodles.jpg" data-title="Chicken Curry" data-desc="Spicy chicken curry with rich gravy.">
+        <img src="images/fruitsa.jpg" data-title="Pancakes" data-desc="Fluffy pancakes with maple syrup.">
+        <img src="images/fruitsal.jpg" data-title="Burger" data-desc="Classic beef burger with cheddar cheese.">
+        <img src="images/friedchicken.jpg" data-title="Pizza Pepperoni" data-desc="Crispy pizza with pepperoni slices.">
+        <img src="images/dumbling.png" data-title="Fried Rice" data-desc="Fried rice with vegetables and chicken.">
+        <img src="images/fruits.jpg" data-title="Lasagna" data-desc="Layered pasta with cheese and meat sauce.">
+        <img src="images/salisberrysteak.jpg" data-title="Ice Cream Sundae" data-desc="Vanilla ice cream with chocolate topping.">
+        <img src="images/vegsalad.jpg" data-title="Grilled Vegetables" data-desc="Mixed veggies grilled to perfection.">
+      </div>
+    </div>
+
+    <!-- Thumbnail carousel -->
+    <div class="thumb-carousel">
+      <button class="nav-btn left">&#10094;</button>
+      <div class="thumb-wrapper">
+        <div class="thumb-container">
+          <!-- Thumbnails -->
+          <div class="thumb" data-index="0"><img src="images/panneer.jpg"></div>
+          <div class="thumb" data-index="1"><img src="images/corn.jpg"></div>
+          <div class="thumb" data-index="2"><img src="images/fruits.jpg"></div>
+          <div class="thumb" data-index="3"><img src="images/salisberrysteak.jpg"></div>
+          <div class="thumb" data-index="4"><img src="images/ST.png"></div>
+          <div class="thumb" data-index="5"><img src="images/roll.jpg"></div>
+          <div class="thumb" data-index="6"><img src="images/veg.jpg"></div>
+          <div class="thumb" data-index="7"><img src="images/vegsalad.jpg"></div>
+          <div class="thumb" data-index="8"><img src="images/panneer.jpg"></div>
+          <div class="thumb" data-index="9"><img src="images/pasta.jpg"></div>
+          <div class="thumb" data-index="10"><img src="images/noodles.jpg"></div>
+          <div class="thumb" data-index="11"><img src="images/fruitsa.jpg"></div>
+          <div class="thumb" data-index="12"><img src="images/fruitsal.jpg"></div>
+          <div class="thumb" data-index="13"><img src="images/friedchicken.jpg"></div>
+          <div class="thumb" data-index="14"><img src="images/dumbling.png"></div>
+          <div class="thumb" data-index="15"><img src="images/fruits.jpg"></div>
+          <div class="thumb" data-index="16"><img src="images/salisberrysteak.jpg"></div>
+          <div class="thumb" data-index="17"><img src="images/vegsalad.jpg"></div>
+        </div>
+      </div>
+      <button class="nav-btn right">&#10095;</button>
+    </div>
+  </section>
+<script src="index.js"></script>
+</body>
+</html>
