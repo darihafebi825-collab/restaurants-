@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leafy & Meaty</title>
+  <link rel="stylesheet" href="index.css">
+  <style>
+    html {
+      scroll-behavior: smooth; /* Smooth scrolling */
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <nav>
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo.png" alt="Company Logo">
+      </a>
+    </div>
+
+    <div class="toggle-btn" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul>
+      <li><a href="index.html"><img src="images/home.png" alt="Home"><h3>Home</h3></a></li>
+      <li><a href="menu.html"><img src="images/menu.png" alt="Menu"><h3>Menu</h3></a></li>
+      <li><a href="reserve.html"><img src="images/res.png" alt="Reservation"><h3>Reservation</h3></a></li>
+      <li><a href="index.html#contact"><img src="images/contact.png" alt="Contact"><h3>Contact</h3></a></li>
+      <li>
+        <img src="images/search.png" alt="Search">
+        <input type="text" placeholder="Search..." >
+      </li>
+    </ul>
+  </nav>
+</div>
+
+
+  <!-- ===== HOME SECTION ===== -->
+  <div class="home" id="home">
+    <div class="blobs">
+      <img src="images/ST.png" alt="">
+      <div class="text">
+        <h1>Leafy & Meaty</h1>
+        <p>Food is our love language. Veg or non-veg, we’re fluent.</p>
+        <div class="buttons">
+          <button class="menu-btn">Belly’s Choice</button>
+          <button class="reservation-btn">Hold My Seat</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MENU SECTION ===== -->
+  <section class="menu-section" id="menu">
+    <div class="menu-container">
+      <div class="menu-text">
+        <h1 id="dish-title">Margherita Pizza</h1>
+        <p id="dish-desc">Classic Italian pizza with mozzarella and basil.</p>
+        <button class="order-btn">Pick Me, I’m Yummy!</button>
+      </div>
+      <div class="menu-image">
+        <!-- 18 images -->
+      
+  <img src="images/panneer.jpg" class="active" data-title="Paneer Tikka" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+  <img src="images/corn.jpg" data-title="Spicy Mexican Corn" data-desc="Rating: ⭐⭐⭐⭐⭐ (5/5)">
+  <img src="images/fruits.jpg" data-title="Berry Bliss Salad" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+  <img src="images/salisberrysteak.jpg" data-title="Salisberry Steak" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+  <img src="images/ST.png" data-title="BBQ Glazed Flank Steak" data-desc="⭐⭐⭐⭐⭐ (5/5)">
+  <img src="images/roll.jpg" data-title="Spicy Steak Wraps" data-desc="⭐⭐⭐⭐⭐ (5/5)">
+  <img src="images/veg.jpg" data-title="Classic Caesar Salad (Veg)" data-desc="Rating: ⭐⭐⭐⭐☆ (4/5)">
+  <img src="images/vegsalad.jpg" data-title="Classic Spinach Salad" data-desc="Rating: ⭐⭐⭐⭐⭐ (5/5)">
+  <img src="images/panneer.jpg" data-title="Paneer Tikka (2)" data-desc="Rating: ⭐⭐⭐⭐⭐ (5/5)">
+  <img src="images/pasta.jpg" data-title="Pasta" data-desc="Juicy Italian pasta cooked to perfection.">
+  <img src="images/noodles.jpg" data-title="Chicken Curry Noodles" data-desc="Spicy chicken curry with rich gravy.">
+  <img src="images/fruitsa.jpg" data-title="Pancakes" data-desc="Fluffy pancakes with maple syrup.">
+  <img src="images/fruitsal.jpg" data-title="Burger" data-desc="Classic beef burger with cheddar cheese.">
+  <img src="images/friedchicken.jpg" data-title="Pizza Pepperoni" data-desc="Crispy pizza with pepperoni slices.">
+  <img src="images/dumbling.png" data-title="Fried Rice" data-desc="Fried rice with vegetables and chicken.">
+  <img src="images/fruits.jpg" data-title="Lasagna" data-desc="Layered pasta with cheese and meat sauce.">
+  <img src="images/salisberrysteak.jpg" data-title="Ice Cream Sundae" data-desc="Vanilla ice cream with chocolate topping.">
+  <img src="images/vegsalad.jpg" data-title="Grilled Vegetables" data-desc="Mixed veggies grilled to perfection.">
+</div>
+
+    </div>
+
+    <!-- Thumbnail carousel -->
+    <div class="thumb-carousel">
+      <button class="nav-btn left">&#10094;</button>
+      <div class="thumb-wrapper">
+        <div class="thumb-container">
+          <!-- Thumbnails -->
+          <div class="thumb" data-index="0"><img src="images/panneer.jpg"></div>
+          <div class="thumb" data-index="1"><img src="images/corn.jpg"></div>
+          <div class="thumb" data-index="2"><img src="images/fruits.jpg"></div>
+          <div class="thumb" data-index="3"><img src="images/salisberrysteak.jpg"></div>
+          <div class="thumb" data-index="4"><img src="images/ST.png"></div>
+          <div class="thumb" data-index="5"><img src="images/roll.jpg"></div>
+          <div class="thumb" data-index="6"><img src="images/veg.jpg"></div>
+          <div class="thumb" data-index="7"><img src="images/vegsalad.jpg"></div>
+          <div class="thumb" data-index="8"><img src="images/panneer.jpg"></div>
+          <div class="thumb" data-index="9"><img src="images/pasta.jpg"></div>
+          <div class="thumb" data-index="10"><img src="images/noodles.jpg"></div>
+          <div class="thumb" data-index="11"><img src="images/fruitsa.jpg"></div>
+          <div class="thumb" data-index="12"><img src="images/fruitsal.jpg"></div>
+          <div class="thumb" data-index="13"><img src="images/friedchicken.jpg"></div>
+          <div class="thumb" data-index="14"><img src="images/dumbling.png"></div>
+          <div class="thumb" data-index="15"><img src="images/fruits.jpg"></div>
+          <div class="thumb" data-index="16"><img src="images/salisberrysteak.jpg"></div>
+          <div class="thumb" data-index="17"><img src="images/vegsalad.jpg"></div>
+        </div>
+      </div>
+      <button class="nav-btn right">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION SECTION ===== -->
+  <div class="reservation" id="reservation">
+    <div class="reservcontent">
+      <h1>Reserve Your Table</h1>
+      <p>Book your table in advance and enjoy a delightful dining experience with us. Choose your date, time, and let us take care of the rest!</p>
+      
+     
+  <button id="reserveBtn" class="reserve-btn">Reserve Now</button>
+
+
+
+      
+    </div>
+    <div class="reservationinfo">
+      <h2>Reserve from Home</h2>
+     
+      <p>No need to wait! Simply fill out your details and select your preferred time. Your table will be ready when you arrive — safe, quick, and hassle-free!</p>
+   
+    </div>
+  </div>
+<!-- Reservation Modal -->
+<div id="reservationModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+
+    <!-- Reservation Form inside Modal -->
+    <div class="app">
+      <div class="top-half">
+        <div class="left">
+          <img src="images/re.png" alt="restaurant-icon">
+        </div>
+        <div class="right">
+          <h2>Restaurant<br>Reservations</h2>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="date">Date:</label>
+        <input type="date" id="date">
+
+        <label for="number">Number of Guests:</label>
+        <input type="number" id="number" placeholder="Guests">
+
+        <div class="table-section">
+          <div class="table-header">
+            <span>Table</span>
+            <span>Seats</span>
+            <span>Time</span>
+          </div>
+
+          <div class="table-list">
+            <div class="table-item" data-table="1">
+              <div class="table-left">
+                <div class="circle c1">1</div>
+                <span>2</span>
+              </div>
+              <div class="time">18:30 - 20:00</div>
+            </div>
+            <div class="table-item" data-table="2">
+              <div class="table-left">
+                <div class="circle c2">2</div>
+                <span>4</span>
+              </div>
+              <div class="time">16:00 - 18:30</div>
+            </div>
+            <div class="table-item" data-table="3">
+              <div class="table-left">
+                <div class="circle c3">3</div>
+                <span>6</span>
+              </div>
+              <div class="time">20:00 - 22:30</div>
+            </div>
+            <div class="table-item" data-table="4">
+              <div class="table-left">
+                <div class="circle c4">4</div>
+                <span>2</span>
+              </div>
+              <div class="time">18:00 - 19:30</div>
+            </div>
+            <div class="table-item" data-table="5">
+              <div class="table-left">
+                <div class="circle c5">5</div>
+                <span>4</span>
+              </div>
+              <div class="time">19:30 - 21:00</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="submit-btn" id="submitBtn">Reserve Now</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <div class="contact" id="contact">
+    <div class="contactinsidebox">
+      <h1>Lets Gossip</h1>
+      <p>We’d love to gossip with you about our restaurant! Send us a message below.</p>
+      <form>
+        <div class="input">
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="input">
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="input">
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  
+  <div class="mapcontainer">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3948.402009082933!2d77.29309257380282!3d8.26272270051525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f9dfcb784b17%3A0xc1584eb32c388d9b!2sLocation%20Multi%20Cuisine%20Restaurant!5e0!3m2!1sen!2sin!4v1760531192417!5m2!1sen!2sin" 
+      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
